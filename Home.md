@@ -37,10 +37,10 @@ Your data is stored locally in a SQLite database. In production, it's recommende
 
 3. Start the app with:
 
-```bash
-npm install
-npm run dev
-```
+   ```bash
+   npm install
+   npm run dev
+   ```
 
 ---
 
